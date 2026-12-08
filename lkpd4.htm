@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>  
+    <script>
+// NO 1
+// let pabp = Number(prompt("Masukkan nilai PABP:"));
+// let DPK = Number(prompt("Masukkan nilai DPK:"));
+// let MTK = Number(prompt("Masukkan nilai MTK:"));
+
+// function hitungnilai(pabp, DPK, MTK) {      try{  let total = pabp + DPK + MTK;
+//     let rata = total / 3;
+//     let grade;
+
+//     if (rata >= 80 && rata <= 100) {
+//         grade = "Nilai A";
+//     }
+
+//     if (rata >= 75 && rata < 80) {
+//         grade = "Nilai B";
+//     }
+
+//     if (rata >= 65 && rata < 75) {
+//         grade = "Nilai C";
+//     }
+
+//     if (rata >= 45 && rata < 65) {
+//         grade = "Nilai D";
+//     }
+
+//     if (rata >= 0 && rata < 45) {
+//         grade = "Nilai E";
+//     }
+
+//     if (rata < 0 || rata > 100) {
+//         grade = "Nilai K";
+//     }
+
+//     alert("Rata-rata nilai: " + rata +
+//           "\nGrade: " + grade);}catch(err){
+//             alert("ada yang salah \n"+ err.name + " "+ err.message);
+//         }
+  
+// }
+
+// hitungnilai(pabp, DPK, MTK);
+
+
+
+// NO 2
+function o(){      try{ let a = prompt("Masukkan kode pegawai:");
+
+let golongan = a.substring(0,1);
+let day = a.substring(1,3);
+let month = a.substring(3,5);
+let year = a.substring(5,9);
+let kode = a.substring(9,11);
+
+switch (month) {
+    case "01":
+        month = "JANUARI";
+        break;
+    case "02":
+        month = "FEBRUARI";
+        break;
+    case "03":
+        month = "MARET";
+        break;
+    case "04":
+        month = "APRIL";
+        break;
+    case "05":
+        month = "MEI";
+        break;
+    case "06":
+        month = "JUNI";
+        break;
+    case "07":
+        month = "JULI";
+        break;
+    case "08":
+        month = "AGUSTUS";
+        break;
+    case "09":
+        month = "SEPTEMBER";
+        break;
+    case "10":
+        month = "OKTOBER";
+        break;
+    case "11":
+        month = "NOVEMBER";
+        break;
+    case "12":
+        month = "DESEMBER";
+        break;
+}
+
+alert("Golongan: " + golongan +
+      "\nTanggal lahir: " + day + " " + month + " " + year +
+      "\nNomor urut: " + kode);}catch(err){
+            alert("ada yang salah \n"+ err.name + " "+ err.message);
+        }
+   }o()
+
+//NO 3
+
+// function o(){      try{    let jam =Number(prompt("masukan jam,menit ,dan detik"))
+// let menit = Number(prompt (""))
+// let detik = Number(prompt(""))
+// detik=detik + 1
+// if (detik==60){
+//     detik=0
+//     menit=menit + 1
+// }if (menit==60){
+//    menit=0
+//     jam = jam + 1
+// }
+// alert("jam="+jam+ " menit = "+ menit+" detik = "+detik)}catch(err){
+//             alert("ada yang salah \n"+ err.name + " "+ err.message);
+//         }
+
+// }o()
+
+        </script>
+</body>
+</html>

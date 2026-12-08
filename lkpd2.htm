@@ -1,0 +1,65 @@
+// No. 1
+// function printHitungGaji () {
+
+//     let namaKaryawan = String(prompt(`Masukkan nama Anda`));
+//     let gajiPokok = Number(prompt(`Masukkan gaji pokok Anda`));
+//     let tunjangan = 0.2 * gajiPokok;
+//     let pajak = 0.15 * (gajiPokok + tunjangan);
+//     let gajiBersih = gajiPokok + tunjangan - pajak;
+
+//         alert (`
+//             === Detail Karyawan === \n
+//             Nama karyawan : ${namaKaryawan} \n
+//             Tunjangan : Rp.${tunjangan} \n
+//             Pajak : Rp.${pajak} \n
+//             Gaji bersih : Rp.${gajiBersih}
+//         `)
+
+// } try {
+//     printHitungGaji();
+// } catch(err) {
+//     alert ("Ada yang salah! " + err.name + " " + err.message);
+// } finally {
+//     alert ("Selamat bekerja kembali!");
+// }
+
+
+
+// No. 2
+// function konversiDetik () {
+
+//     let jam = Number(prompt(`Masukkan nilai jam`)) || 0;
+//     let menit = Number(prompt(`Masukkan nilai menit`)) || 0;
+//     let detik = Number(prompt(`Masukkan nilai detik`)) || 0;
+
+//     let totalDetik = (jam * 3600) + (menit * 60) + detik;
+
+//     alert(`Total detik dari data adalah ${totalDetik}`)
+// } try {
+//     konversiDetik ();
+// } catch(err) {
+//     alert ("Ada yang salah! " + err.name + " " + err.message);
+// } finally {
+//     alert ("Terima kasih sudah menggunakan layanan kami!");
+// }
+
+// No. 3
+// function konversiDetikMenitJam () {
+//     let inputDetik = Number(prompt(`Masukkan nilai detik`));
+
+//     let jam = Math.floor(inputDetik / 3600);
+//     let sisaDetikJam = inputDetik % 3600;
+
+//     let menit = Math.floor(sisaDetikJam / 60);
+//     let sisaDetikMenit = sisaDetikJam % 60;
+
+//     let detik = sisaDetikMenit
+
+//     alert(`${inputDetik} detik adalah ${jam} jam, ${menit} menit, ${detik} detik`)
+// } try {
+//     konversiDetikMenitJam ();
+// } catch(err) {
+//     alert ("Ada yang salah! " + err.name + " " + err.message);
+// } finally {
+//     alert ("Terimakasih sudah menggunakan layanan kami!");
+// }
